@@ -41,7 +41,7 @@
         </ul>
       </td>
       <td width="36%" align="center">
-        <img src="https://i.pinimg.com/736x/41/b2/41/41b241801ef14fd4c3ce01851b969c35.jpg" alt="Anime illustration" width="100%" />
+        <img src="satyam-portrait.jpg" alt="Satyam Kumar Jha beside his motorcycle at night" width="100%" />
       </td>
     </tr>
   </table>
