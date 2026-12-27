@@ -32,11 +32,11 @@
       <td width="64%" align="left" valign="center">
         <h2>✦ About Me</h2>
         <p>
-          <b>Full-Stack Engineer</b> and final-year <b>BCA</b> student based in India, focused on shipping production web and mobile software from <b>initial Figma architecture to live deployment</b>. Founder of <b><a href="https://senostudio.in">SENO Studio</a></b>, where I have led end-to-end delivery across <b>30 projects</b> (5 commercial client builds, 25 academic/student builds).
+          <b>Full-Stack Engineer</b> and final-year <b>BCA</b> student based in India, focused on shipping production web and mobile software from <b>initial Figma architecture to live deployment</b>. Founder of <b><a href="https://senostudio.in">SENO Studio</a></b>, where I have led end-to-end delivery across <b>30 projects</b> (10 commercial client builds, 25 academic/student builds).
         </p>
         <ul>
           <li><b>Core Engineering:</b> Production apps with <b>React, Next.js, TypeScript, Node.js, PostgreSQL &amp; Supabase</b> (Row Level Security), plus offline-first <b>Flutter</b> mobile experiences.</li>
-          <li><b>Currently Building:</b> <b><a href="https://bankaii-pi.vercel.app">BANKAII</a></b> — a full-stack community platform for anime, manga &amp; manhwa fans (live in beta with 20 active members) — while sharpening fundamentals in <b>DSA, Python &amp; applied ML</b>.</li>
+          <li><b>Currently Building:</b> <b><a href="https://bankaii-pi.vercel.app">BANKAII</a></b> — a full-stack community platform for anime, manga &amp; manhwa fans (live in beta with 20 active members) </b>.</li>
           <li><b>Availability:</b> Seeking <b>Software Engineer, Junior SWE, and Frontend Engineering</b> roles or internships. Outside engineering, I bring the same consistency to <b>martial arts training</b> and follow anime &amp; manga.</li>
         </ul>
       </td>
