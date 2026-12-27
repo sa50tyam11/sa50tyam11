@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6C63FF,100:ff5fb0&height=170&section=header&text=Satyam%20Kumar%20Jha&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Engineer%20%E2%80%A2%20Founder%20of%20SENO%20Studio&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
 
   <a href="https://satyamkrjha.site">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=A45CFF&center=true&vCenter=true&width=740&lines=End-to-End+Product+Engineering+%E2%80%94+Figma+to+Production.;30+Projects+Delivered+at+SENO+Studio+(5+Client%2C+25+Student).;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL+%E2%80%A2+Flutter.;Open+to+Software+Engineer%2C+Junior+SWE+%26+Frontend+Roles." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=A45CFF&center=true&vCenter=true&width=740&lines=End-to-End+Product+Engineering+%E2%80%94+Figma+to+Production.;30+Projects+Delivered+at+SENO+Studio+(10+Client%2C+25+Student).;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL+%E2%80%A2+Flutter.;Open+to+Software+Engineer%2C+Junior+SWE+%26+Frontend+Roles." alt="Typing SVG" />
   </a>
 
   <br />
